@@ -2,6 +2,22 @@ body {
     font-family: Georgia, 'Times New Roman', Times, serif;
     width: auto;
     font-weight: 200;
-    background-color: #d1f7ff;
+    background-color: #effcff;
     color: black;
+    margin: 25px;
+   
+}
+
+.bild1 img {
+
+display: block;
+margin: 0 auto;
+
+   
+}
+
+.bild2 img { 
+    
+display: block;
+margin: 0 auto;
 }
